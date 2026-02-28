@@ -1,0 +1,5 @@
+.env
+/out
+dump.vcd
+/.vscode
+Vtb
